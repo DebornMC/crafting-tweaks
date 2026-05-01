@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"birch_door",
+	"result": {
+		"id": "birch_trapdoor"
+	}
+}

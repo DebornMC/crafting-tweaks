@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:bamboo/cuttable_to_1fence_gate",
+	"result": {
+		"id": "bamboo_fence_gate"
+	}
+}

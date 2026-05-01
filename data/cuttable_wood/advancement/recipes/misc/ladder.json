@@ -1,0 +1,52 @@
+{
+	"criteria": {
+		"has_item_tag_logs": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#logs"
+					}
+				]
+			}
+		},
+		"has_item_tag_chest_boats": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#chest_boats"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/boats_wo_chest": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/boats_wo_chest"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/cuttable_to_1ladder": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/cuttable_to_1ladder"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:misc/3ladder",
+			"cuttable_wood:misc/5ladder",
+			"cuttable_wood:misc/4ladder",
+			"cuttable_wood:misc/1ladder"
+		]
+	}
+}

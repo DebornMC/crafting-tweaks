@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:acacia/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:acacia/1stripped_log",
+			"cuttable_wood:acacia/4planks",
+			"cuttable_wood:acacia/2door",
+			"cuttable_wood:acacia/2trapdoor",
+			"cuttable_wood:acacia/5stairs",
+			"cuttable_wood:acacia/8slab",
+			"cuttable_wood:acacia/2sign",
+			"cuttable_wood:acacia/1sign",
+			"cuttable_wood:acacia/2fence",
+			"cuttable_wood:acacia/1fence",
+			"cuttable_wood:acacia/2fence_gate",
+			"cuttable_wood:acacia/1fence_gate",
+			"cuttable_wood:acacia/2pressure_plate",
+			"cuttable_wood:acacia/1pressure_plate",
+			"cuttable_wood:acacia/4button",
+			"cuttable_wood:acacia/5button",
+			"cuttable_wood:acacia/1button",
+			"cuttable_wood:acacia/2button",
+			"cuttable_wood:acacia/stripped_wood_from_wood",
+			"cuttable_wood:acacia/log_from_wood",
+			"cuttable_wood:acacia/stairs_from_planks",
+			"cuttable_wood:acacia/slab_from_planks",
+			"cuttable_wood:acacia/trapdoor_from_door",
+			"cuttable_wood:acacia/slab_from_stairs"
+		]
+	}
+}

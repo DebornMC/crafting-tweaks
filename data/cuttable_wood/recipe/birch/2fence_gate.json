@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:birch/cuttable_to_2fence_gate",
+	"result": {
+		"id": "birch_fence_gate",
+		"count": 2
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:cherry/cuttable_to_2fence",
+	"result": {
+		"id": "cherry_fence",
+		"count": 2
+	}
+}

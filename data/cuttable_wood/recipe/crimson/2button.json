@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:crimson/cuttable_to_2button",
+	"result": {
+		"id": "crimson_button",
+		"count": 2
+	}
+}

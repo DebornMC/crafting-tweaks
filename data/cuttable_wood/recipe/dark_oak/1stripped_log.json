@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:dark_oak/cuttable_to_1stripped_log",
+	"result": {
+		"id": "stripped_dark_oak_log"
+	}
+}

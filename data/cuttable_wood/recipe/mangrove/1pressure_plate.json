@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_1pressure_plate",
+	"result": {
+		"id": "mangrove_pressure_plate"
+	}
+}

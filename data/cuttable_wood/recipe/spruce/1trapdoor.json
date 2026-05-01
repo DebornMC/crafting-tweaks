@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_1trapdoor",
+	"result": {
+		"id": "spruce_trapdoor"
+	}
+}

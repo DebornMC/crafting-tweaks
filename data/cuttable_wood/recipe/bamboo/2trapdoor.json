@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:bamboo/cuttable_to_2trapdoor",
+	"result": {
+		"id": "bamboo_trapdoor",
+		"count": 2
+	}
+}

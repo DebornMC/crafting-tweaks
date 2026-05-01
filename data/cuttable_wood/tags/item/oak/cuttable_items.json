@@ -1,0 +1,21 @@
+{
+	"values": [
+		"oak_wood",
+		"stripped_oak_wood",
+		"oak_log",
+		"stripped_oak_log",
+		"oak_chest_boat",
+		"oak_boat",
+		"oak_planks",
+		"oak_door",
+		"oak_trapdoor",
+		"oak_stairs",
+		"oak_slab",
+		"oak_sign",
+		"oak_hanging_sign",
+		"oak_fence",
+		"oak_fence_gate",
+		"oak_pressure_plate",
+		"oak_button"
+	]
+}

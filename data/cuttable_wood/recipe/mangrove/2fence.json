@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_2fence",
+	"result": {
+		"id": "mangrove_fence",
+		"count": 2
+	}
+}

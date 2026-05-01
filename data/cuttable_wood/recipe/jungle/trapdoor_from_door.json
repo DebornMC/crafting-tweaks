@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"jungle_door",
+	"result": {
+		"id": "jungle_trapdoor"
+	}
+}

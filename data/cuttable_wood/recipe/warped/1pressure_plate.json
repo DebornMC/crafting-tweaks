@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:warped/cuttable_to_1pressure_plate",
+	"result": {
+		"id": "warped_pressure_plate"
+	}
+}

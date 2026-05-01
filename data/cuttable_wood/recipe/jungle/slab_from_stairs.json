@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"jungle_stairs",
+	"result": {
+		"id": "jungle_slab"
+	}
+}

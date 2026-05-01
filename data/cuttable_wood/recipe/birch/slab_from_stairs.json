@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"birch_stairs",
+	"result": {
+		"id": "birch_slab"
+	}
+}

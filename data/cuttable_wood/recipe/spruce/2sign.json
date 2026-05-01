@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_2sign",
+	"result": {
+		"id": "spruce_sign",
+		"count": 2
+	}
+}

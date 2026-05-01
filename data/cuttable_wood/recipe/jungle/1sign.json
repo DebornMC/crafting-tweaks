@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:jungle/cuttable_to_1sign",
+	"result": {
+		"id": "jungle_sign"
+	}
+}

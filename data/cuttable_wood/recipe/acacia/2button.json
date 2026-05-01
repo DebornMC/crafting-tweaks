@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:acacia/cuttable_to_2button",
+	"result": {
+		"id": "acacia_button",
+		"count": 2
+	}
+}

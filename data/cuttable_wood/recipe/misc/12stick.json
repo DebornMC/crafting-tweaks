@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#chest_boats",
+	"result": {
+		"id": "stick",
+		"count": 12
+	}
+}

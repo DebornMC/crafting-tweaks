@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"warped_stairs",	
+	"result": {
+		"id": "warped_slab"
+	}
+}

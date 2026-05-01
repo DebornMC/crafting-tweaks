@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_2pressure_plate",
+	"result": {
+		"id": "spruce_pressure_plate",
+		"count": 2
+	}
+}

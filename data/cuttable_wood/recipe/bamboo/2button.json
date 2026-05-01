@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:bamboo/cuttable_to_2button",
+	"result": {
+		"id": "bamboo_button",
+		"count": 2
+	}
+}

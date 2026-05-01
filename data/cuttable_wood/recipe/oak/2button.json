@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:oak/cuttable_to_2button",
+	"result": {
+		"id": "oak_button",
+		"count": 2
+	}
+}

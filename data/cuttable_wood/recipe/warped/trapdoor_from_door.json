@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"warped_door",
+	"result": {
+		"id": "warped_trapdoor"
+	}
+}

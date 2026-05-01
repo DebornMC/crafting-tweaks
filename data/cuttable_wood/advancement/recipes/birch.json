@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:birch/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:birch/1stripped_log",
+			"cuttable_wood:birch/4planks",
+			"cuttable_wood:birch/2door",
+			"cuttable_wood:birch/2trapdoor",
+			"cuttable_wood:birch/5stairs",
+			"cuttable_wood:birch/8slab",
+			"cuttable_wood:birch/2sign",
+			"cuttable_wood:birch/1sign",
+			"cuttable_wood:birch/2fence",
+			"cuttable_wood:birch/1fence",
+			"cuttable_wood:birch/2fence_gate",
+			"cuttable_wood:birch/1fence_gate",
+			"cuttable_wood:birch/2pressure_plate",
+			"cuttable_wood:birch/1pressure_plate",
+			"cuttable_wood:birch/4button",
+			"cuttable_wood:birch/5button",
+			"cuttable_wood:birch/1button",
+			"cuttable_wood:birch/2button",
+			"cuttable_wood:birch/stripped_wood_from_wood",
+			"cuttable_wood:birch/log_from_wood",
+			"cuttable_wood:birch/stairs_from_planks",
+			"cuttable_wood:birch/slab_from_planks",
+			"cuttable_wood:birch/trapdoor_from_door",
+			"cuttable_wood:birch/slab_from_stairs"
+		]
+	}
+}

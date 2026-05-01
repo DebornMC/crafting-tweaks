@@ -1,0 +1,21 @@
+{
+	"values": [
+		"acacia_wood",
+		"stripped_acacia_wood",
+		"acacia_log",
+		"stripped_acacia_log",
+		"acacia_chest_boat",
+		"acacia_boat",
+		"acacia_planks",
+		"acacia_door",
+		"acacia_trapdoor",
+		"acacia_stairs",
+		"acacia_slab",
+		"acacia_sign",
+		"acacia_hanging_sign",
+		"acacia_fence",
+		"acacia_fence_gate",
+		"acacia_pressure_plate",
+		"acacia_button"
+	]
+}

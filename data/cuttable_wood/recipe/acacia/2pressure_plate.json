@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:acacia/cuttable_to_2pressure_plate",
+	"result": {
+		"id": "acacia_pressure_plate",
+		"count": 2
+	}
+}

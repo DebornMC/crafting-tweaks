@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:bamboo/cuttable_to_1mosaic_stairs",
+	"result": {
+		"id": "bamboo_mosaic_stairs"
+	}
+}

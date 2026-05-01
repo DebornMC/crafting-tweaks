@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#bamboo_logs",
+	"result": {
+		"id": "bamboo_shelf",
+		"count": 1
+	}
+}

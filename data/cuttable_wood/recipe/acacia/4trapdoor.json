@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:acacia/cuttable_to_4trapdoor",
+	"result": {
+		"id": "acacia_trapdoor",
+		"count": 4
+	}
+}

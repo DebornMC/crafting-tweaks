@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:jungle/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:jungle/1stripped_log",
+			"cuttable_wood:jungle/4planks",
+			"cuttable_wood:jungle/2door",
+			"cuttable_wood:jungle/2trapdoor",
+			"cuttable_wood:jungle/5stairs",
+			"cuttable_wood:jungle/8slab",
+			"cuttable_wood:jungle/2sign",
+			"cuttable_wood:jungle/1sign",
+			"cuttable_wood:jungle/2fence",
+			"cuttable_wood:jungle/1fence",
+			"cuttable_wood:jungle/2fence_gate",
+			"cuttable_wood:jungle/1fence_gate",
+			"cuttable_wood:jungle/2pressure_plate",
+			"cuttable_wood:jungle/1pressure_plate",
+			"cuttable_wood:jungle/4button",
+			"cuttable_wood:jungle/5button",
+			"cuttable_wood:jungle/1button",
+			"cuttable_wood:jungle/2button",
+			"cuttable_wood:jungle/stripped_wood_from_wood",
+			"cuttable_wood:jungle/log_from_wood",
+			"cuttable_wood:jungle/stairs_from_planks",
+			"cuttable_wood:jungle/slab_from_planks",
+			"cuttable_wood:jungle/trapdoor_from_door",
+			"cuttable_wood:jungle/slab_from_stairs"
+		]
+	}
+}

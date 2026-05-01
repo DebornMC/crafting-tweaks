@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:misc/cuttable_to_1ladder",
+	"result": {
+		"id": "ladder"
+	}
+}

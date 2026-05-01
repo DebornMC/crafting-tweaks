@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:oak/cuttable_to_1button",
+	"result": {
+		"id": "oak_button"
+	}
+}

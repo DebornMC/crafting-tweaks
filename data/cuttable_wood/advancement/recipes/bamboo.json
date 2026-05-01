@@ -1,0 +1,46 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:bamboo/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:bamboo/2planks",
+			"cuttable_wood:bamboo/2door",
+			"cuttable_wood:bamboo/1door",
+			"cuttable_wood:bamboo/2trapdoor",
+			"cuttable_wood:bamboo/1trapdoor",
+			"cuttable_wood:bamboo/2stairs",
+			"cuttable_wood:bamboo/4slab",
+			"cuttable_wood:bamboo/2sign",
+			"cuttable_wood:bamboo/1sign",
+			"cuttable_wood:bamboo/2fence",
+			"cuttable_wood:bamboo/1fence",
+			"cuttable_wood:bamboo/2fence_gate",
+			"cuttable_wood:bamboo/1fence_gate",
+			"cuttable_wood:bamboo/2pressure_plate",
+			"cuttable_wood:bamboo/1pressure_plate",
+			"cuttable_wood:bamboo/5button",
+			"cuttable_wood:bamboo/1button",
+			"cuttable_wood:bamboo/2button",
+			"cuttable_wood:bamboo/2mosaic",
+			"cuttable_wood:bamboo/1mosaic_stairs",
+			"cuttable_wood:bamboo/2mosaic_stairs",
+			"cuttable_wood:bamboo/2mosaic_slab",
+			"cuttable_wood:bamboo/1mosaic_slab",
+			"cuttable_wood:bamboo/4mosaic_slab",
+			"cuttable_wood:bamboo/stairs_from_planks",
+			"cuttable_wood:bamboo/slab_from_planks",
+			"cuttable_wood:bamboo/slab_from_stairs",
+			"cuttable_wood:bamboo/stripped_bamboo_block_from_bamboo_block"
+		]
+	}
+}

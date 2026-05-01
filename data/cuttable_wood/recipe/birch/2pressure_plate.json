@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:birch/cuttable_to_2pressure_plate",
+	"result": {
+		"id": "birch_pressure_plate",
+		"count": 2
+	}
+}

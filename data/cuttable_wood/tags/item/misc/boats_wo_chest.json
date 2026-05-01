@@ -1,0 +1,17 @@
+{
+	"values": [
+		"oak_boat",
+		"spruce_boat",
+		"birch_boat",
+		"jungle_boat",
+		"acacia_boat",
+		"dark_oak_boat",
+		"mangrove_boat",
+		"bamboo_raft",
+		"cherry_boat",
+		{
+			"id": "pale_oak_boat",
+			"required": false
+		}
+	]
+}

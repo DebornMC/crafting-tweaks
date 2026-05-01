@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "stained_glass",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": "#minecraft:stained_glass",
+    "X":"minecraft:black_dye"
+  },
+  "result": {
+    "id": "minecraft:black_stained_glass",
+    "count": 8
+  }
+}

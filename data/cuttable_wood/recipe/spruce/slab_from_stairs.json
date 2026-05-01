@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"spruce_stairs",
+	"result": {
+		"id": "spruce_slab"
+	}
+}

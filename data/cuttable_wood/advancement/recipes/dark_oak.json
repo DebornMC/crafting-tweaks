@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:dark_oak/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:dark_oak/1stripped_log",
+			"cuttable_wood:dark_oak/4planks",
+			"cuttable_wood:dark_oak/2door",
+			"cuttable_wood:dark_oak/2trapdoor",
+			"cuttable_wood:dark_oak/5stairs",
+			"cuttable_wood:dark_oak/8slab",
+			"cuttable_wood:dark_oak/2sign",
+			"cuttable_wood:dark_oak/1sign",
+			"cuttable_wood:dark_oak/2fence",
+			"cuttable_wood:dark_oak/1fence",
+			"cuttable_wood:dark_oak/2fence_gate",
+			"cuttable_wood:dark_oak/1fence_gate",
+			"cuttable_wood:dark_oak/2pressure_plate",
+			"cuttable_wood:dark_oak/1pressure_plate",
+			"cuttable_wood:dark_oak/4button",
+			"cuttable_wood:dark_oak/5button",
+			"cuttable_wood:dark_oak/1button",
+			"cuttable_wood:dark_oak/2button",
+			"cuttable_wood:dark_oak/stripped_wood_from_wood",
+			"cuttable_wood:dark_oak/log_from_wood",
+			"cuttable_wood:dark_oak/stairs_from_planks",
+			"cuttable_wood:dark_oak/slab_from_planks",
+			"cuttable_wood:dark_oak/trapdoor_from_door",
+			"cuttable_wood:dark_oak/slab_from_stairs"
+		]
+	}
+}

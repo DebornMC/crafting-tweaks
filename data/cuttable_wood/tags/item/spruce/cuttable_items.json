@@ -1,0 +1,21 @@
+{
+	"values": [
+		"spruce_wood",
+		"stripped_spruce_wood",
+		"spruce_log",
+		"stripped_spruce_log",
+		"spruce_chest_boat",
+		"spruce_boat",
+		"spruce_planks",
+		"spruce_door",
+		"spruce_trapdoor",
+		"spruce_stairs",
+		"spruce_slab",
+		"spruce_sign",
+		"spruce_hanging_sign",
+		"spruce_fence",
+		"spruce_fence_gate",
+		"spruce_pressure_plate",
+		"spruce_button"
+	]
+}

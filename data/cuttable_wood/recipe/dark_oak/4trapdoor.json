@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:dark_oak/cuttable_to_4trapdoor",
+	"result": {
+		"id": "dark_oak_trapdoor",
+		"count": 4
+	}
+}

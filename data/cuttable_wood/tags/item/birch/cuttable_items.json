@@ -1,0 +1,21 @@
+{
+	"values": [
+		"birch_wood",
+		"stripped_birch_wood",
+		"birch_log",
+		"stripped_birch_log",
+		"birch_chest_boat",
+		"birch_boat",
+		"birch_planks",
+		"birch_door",
+		"birch_trapdoor",
+		"birch_stairs",
+		"birch_slab",
+		"birch_sign",
+		"birch_hanging_sign",
+		"birch_fence",
+		"birch_fence_gate",
+		"birch_pressure_plate",
+		"birch_button"
+	]
+}

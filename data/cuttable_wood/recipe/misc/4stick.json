@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:misc/cuttable_to_4stick",
+	"result": {
+		"id": "stick",
+		"count": 4
+	}
+}

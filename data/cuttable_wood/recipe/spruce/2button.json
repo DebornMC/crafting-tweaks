@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_2button",
+	"result": {
+		"id": "spruce_button",
+		"count": 2
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:cherry/cuttable_to_4trapdoor",
+	"result": {
+		"id": "cherry_trapdoor",
+		"count": 4
+	}
+}

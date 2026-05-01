@@ -1,0 +1,85 @@
+{
+	"criteria": {
+		"has_item_tag_logs": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#logs"
+					}
+				]
+			}
+		},
+		"has_item_tag_chest_boats": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#chest_boats"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/boats_wo_chest": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/boats_wo_chest"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/cuttable_to_2stick": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/cuttable_to_2stick"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/cuttable_to_3stick": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/cuttable_to_3stick"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/cuttable_to_1stick": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/cuttable_to_1stick"
+					}
+				]
+			}
+		},
+		"has_item_tag_cuttable_wood:misc/cuttable_to_4stick": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:misc/cuttable_to_4stick"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:misc/8stick",
+			"cuttable_wood:misc/12stick",
+			"cuttable_wood:misc/10stick",
+			"cuttable_wood:misc/2stick",
+			"cuttable_wood:misc/3stick",
+			"cuttable_wood:misc/1stick",
+			"cuttable_wood:misc/4stick"
+		]
+	}
+}

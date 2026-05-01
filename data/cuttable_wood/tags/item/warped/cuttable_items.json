@@ -1,0 +1,19 @@
+{
+	"values": [
+		"warped_hyphae",
+		"stripped_warped_hyphae",
+		"warped_stem",
+		"stripped_warped_stem",
+		"warped_planks",
+		"warped_door",
+		"warped_trapdoor",
+		"warped_stairs",
+		"warped_slab",
+		"warped_sign",
+		"warped_hanging_sign",
+		"warped_fence",
+		"warped_fence_gate",
+		"warped_pressure_plate",
+		"warped_button"
+	]
+}

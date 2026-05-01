@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:cherry/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:cherry/1stripped_log",
+			"cuttable_wood:cherry/4planks",
+			"cuttable_wood:cherry/2door",
+			"cuttable_wood:cherry/2trapdoor",
+			"cuttable_wood:cherry/5stairs",
+			"cuttable_wood:cherry/8slab",
+			"cuttable_wood:cherry/2sign",
+			"cuttable_wood:cherry/1sign",
+			"cuttable_wood:cherry/2fence",
+			"cuttable_wood:cherry/1fence",
+			"cuttable_wood:cherry/2fence_gate",
+			"cuttable_wood:cherry/1fence_gate",
+			"cuttable_wood:cherry/2pressure_plate",
+			"cuttable_wood:cherry/1pressure_plate",
+			"cuttable_wood:cherry/4button",
+			"cuttable_wood:cherry/5button",
+			"cuttable_wood:cherry/1button",
+			"cuttable_wood:cherry/2button",
+			"cuttable_wood:cherry/stripped_wood_from_wood",
+			"cuttable_wood:cherry/log_from_wood",
+			"cuttable_wood:cherry/stairs_from_planks",
+			"cuttable_wood:cherry/slab_from_planks",
+			"cuttable_wood:cherry/trapdoor_from_door",
+			"cuttable_wood:cherry/slab_from_stairs"
+		]
+	}
+}

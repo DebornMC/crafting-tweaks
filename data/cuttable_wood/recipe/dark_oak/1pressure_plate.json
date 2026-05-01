@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:dark_oak/cuttable_to_1pressure_plate",
+	"result": {
+		"id": "dark_oak_pressure_plate"
+	}
+}

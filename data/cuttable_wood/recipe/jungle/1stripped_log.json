@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:jungle/cuttable_to_1stripped_log",
+	"result": {
+		"id": "stripped_jungle_log"
+	}
+}

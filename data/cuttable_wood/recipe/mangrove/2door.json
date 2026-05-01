@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_2door",
+	"result": {
+		"id": "mangrove_door",
+		"count": 2
+	}
+}

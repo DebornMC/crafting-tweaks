@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:jungle/cuttable_to_2fence_gate",
+	"result": {
+		"id": "jungle_fence_gate",
+		"count": 2
+	}
+}

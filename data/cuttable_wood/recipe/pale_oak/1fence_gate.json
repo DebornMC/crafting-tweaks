@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:pale_oak/cuttable_to_1fence_gate",
+	"result": {
+		"id": "pale_oak_fence_gate"
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_4trapdoor",
+	"result": {
+		"id": "mangrove_trapdoor",
+		"count": 4
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"oak_door",
+	"result": {
+		"id": "oak_trapdoor"
+	}
+}

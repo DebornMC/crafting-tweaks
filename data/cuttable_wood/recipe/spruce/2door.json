@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_2door",
+	"result": {
+		"id": "spruce_door",
+		"count": 2
+	}
+}

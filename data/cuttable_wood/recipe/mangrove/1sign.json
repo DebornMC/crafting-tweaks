@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_1sign",
+	"result": {
+		"id": "mangrove_sign"
+	}
+}

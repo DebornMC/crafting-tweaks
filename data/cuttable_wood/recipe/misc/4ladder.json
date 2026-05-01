@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:misc/boats_wo_chest",
+	"result": {
+		"id": "ladder",
+		"count": 4
+	}
+}

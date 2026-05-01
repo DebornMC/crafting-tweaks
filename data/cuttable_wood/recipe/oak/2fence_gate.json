@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:oak/cuttable_to_2fence_gate",
+	"result": {
+		"id": "oak_fence_gate",
+		"count": 2
+	}
+}

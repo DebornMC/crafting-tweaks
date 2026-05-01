@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:acacia/cuttable_to_1fence",
+	"result": {
+		"id": "acacia_fence"
+	}
+}

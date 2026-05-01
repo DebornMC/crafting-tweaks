@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:warped/cuttable_to_2button",
+	"result": {
+		"id": "warped_button",
+		"count": 2
+	}
+}

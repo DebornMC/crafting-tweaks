@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:crimson/cuttable_to_1stripped_stem",
+	"result": {
+		"id": "stripped_crimson_stem"
+	}
+}

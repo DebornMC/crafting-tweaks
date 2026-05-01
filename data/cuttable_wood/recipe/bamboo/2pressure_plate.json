@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:bamboo/cuttable_to_2pressure_plate",
+	"result": {
+		"id": "bamboo_pressure_plate",
+		"count": 2
+	}
+}

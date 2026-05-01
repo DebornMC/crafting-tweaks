@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"acacia_door",
+	"result": {
+		"id": "acacia_trapdoor"
+	}
+}

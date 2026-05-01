@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#logs",
+	"result": {
+		"id": "composter"
+	}
+}

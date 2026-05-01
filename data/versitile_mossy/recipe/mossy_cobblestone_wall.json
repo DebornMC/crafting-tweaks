@@ -1,0 +1,16 @@
+{
+    "type": "crafting_shaped",
+    "result": {
+        "id": "minecraft:mossy_cobblestone_wall",
+        "count": 1
+    },
+    "pattern": [
+        "   ",
+        " a ",
+        " b "
+    ],
+    "key": {
+        "a":  "minecraft:moss_block",
+        "b":  "minecraft:cobblestone_wall"
+    }
+}

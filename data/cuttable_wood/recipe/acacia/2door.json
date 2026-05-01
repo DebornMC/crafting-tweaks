@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:acacia/cuttable_to_2door",
+	"result": {
+		"id": "acacia_door",
+		"count": 2
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"bamboo_stairs",
+	"result": {
+		"id": "bamboo_slab"
+	}
+}

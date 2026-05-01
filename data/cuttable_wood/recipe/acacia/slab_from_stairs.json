@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient":"acacia_stairs",
+	"result": {
+		"id": "acacia_slab"
+	}
+}

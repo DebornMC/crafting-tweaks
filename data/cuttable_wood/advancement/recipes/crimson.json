@@ -1,0 +1,41 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:crimson/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:crimson/1stripped_log",
+			"cuttable_wood:crimson/4planks",
+			"cuttable_wood:crimson/2door",
+			"cuttable_wood:crimson/2trapdoor",
+			"cuttable_wood:crimson/5stairs",
+			"cuttable_wood:crimson/8slab",
+			"cuttable_wood:crimson/2sign",
+			"cuttable_wood:crimson/1sign",
+			"cuttable_wood:crimson/2fence",
+			"cuttable_wood:crimson/1fence",
+			"cuttable_wood:crimson/2fence_gate",
+			"cuttable_wood:crimson/1fence_gate",
+			"cuttable_wood:crimson/2pressure_plate",
+			"cuttable_wood:crimson/1pressure_plate",
+			"cuttable_wood:crimson/4button",
+			"cuttable_wood:crimson/1button",
+			"cuttable_wood:crimson/2button",
+			"cuttable_wood:crimson/stripped_hyphae_from_hyphae",
+			"cuttable_wood:crimson/stem_from_hyphae",
+			"cuttable_wood:crimson/stairs_from_planks",
+			"cuttable_wood:crimson/slab_from_planks",
+			"cuttable_wood:crimson/trapdoor_from_door",
+			"cuttable_wood:crimson/slab_from_stairs"
+		]
+	}
+}

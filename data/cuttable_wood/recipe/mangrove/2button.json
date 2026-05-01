@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:mangrove/cuttable_to_2button",
+	"result": {
+		"id": "mangrove_button",
+		"count": 2
+	}
+}

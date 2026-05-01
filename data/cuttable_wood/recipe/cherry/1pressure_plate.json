@@ -1,0 +1,7 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:cherry/cuttable_to_1pressure_plate",
+	"result": {
+		"id": "cherry_pressure_plate"
+	}
+}

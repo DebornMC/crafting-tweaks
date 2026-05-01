@@ -1,0 +1,8 @@
+{
+	"type": "stonecutting",
+	"ingredient": "#cuttable_wood:spruce/cuttable_to_4trapdoor",
+	"result": {
+		"id": "spruce_trapdoor",
+		"count": 4
+	}
+}

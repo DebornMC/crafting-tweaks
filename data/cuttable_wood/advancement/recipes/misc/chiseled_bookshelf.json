@@ -1,0 +1,19 @@
+{
+	"criteria": {
+		"has_item_tag_logs": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#logs"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:misc/1chiseled_bookshelf"
+		]
+	}
+}

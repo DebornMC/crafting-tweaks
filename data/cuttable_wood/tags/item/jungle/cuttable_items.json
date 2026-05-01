@@ -1,0 +1,21 @@
+{
+	"values": [
+		"jungle_wood",
+		"stripped_jungle_wood",
+		"jungle_log",
+		"stripped_jungle_log",
+		"jungle_chest_boat",
+		"jungle_boat",
+		"jungle_planks",
+		"jungle_door",
+		"jungle_trapdoor",
+		"jungle_stairs",
+		"jungle_slab",
+		"jungle_sign",
+		"jungle_hanging_sign",
+		"jungle_fence",
+		"jungle_fence_gate",
+		"jungle_pressure_plate",
+		"jungle_button"
+	]
+}

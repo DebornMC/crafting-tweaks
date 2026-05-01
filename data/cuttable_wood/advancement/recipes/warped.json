@@ -1,0 +1,41 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:warped/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:warped/1stripped_log",
+			"cuttable_wood:warped/4planks",
+			"cuttable_wood:warped/2door",
+			"cuttable_wood:warped/2trapdoor",
+			"cuttable_wood:warped/5stairs",
+			"cuttable_wood:warped/8slab",
+			"cuttable_wood:warped/2sign",
+			"cuttable_wood:warped/1sign",
+			"cuttable_wood:warped/2fence",
+			"cuttable_wood:warped/1fence",
+			"cuttable_wood:warped/2fence_gate",
+			"cuttable_wood:warped/1fence_gate",
+			"cuttable_wood:warped/2pressure_plate",
+			"cuttable_wood:warped/1pressure_plate",
+			"cuttable_wood:warped/4button",
+			"cuttable_wood:warped/1button",
+			"cuttable_wood:warped/2button",
+			"cuttable_wood:warped/stripped_hyphae_from_hyphae",
+			"cuttable_wood:warped/stem_from_hyphae",
+			"cuttable_wood:warped/stairs_from_planks",
+			"cuttable_wood:warped/slab_from_planks",
+			"cuttable_wood:warped/trapdoor_from_door",
+			"cuttable_wood:warped/slab_from_stairs"
+		]
+	}
+}

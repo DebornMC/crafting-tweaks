@@ -1,0 +1,42 @@
+{
+	"criteria": {
+		"has_a_ingredient": {
+			"trigger": "inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "#cuttable_wood:spruce/cuttable_items"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [
+			"cuttable_wood:spruce/1stripped_log",
+			"cuttable_wood:spruce/4planks",
+			"cuttable_wood:spruce/2door",
+			"cuttable_wood:spruce/2trapdoor",
+			"cuttable_wood:spruce/5stairs",
+			"cuttable_wood:spruce/8slab",
+			"cuttable_wood:spruce/2sign",
+			"cuttable_wood:spruce/1sign",
+			"cuttable_wood:spruce/2fence",
+			"cuttable_wood:spruce/1fence",
+			"cuttable_wood:spruce/2fence_gate",
+			"cuttable_wood:spruce/1fence_gate",
+			"cuttable_wood:spruce/2pressure_plate",
+			"cuttable_wood:spruce/1pressure_plate",
+			"cuttable_wood:spruce/4button",
+			"cuttable_wood:spruce/5button",
+			"cuttable_wood:spruce/1button",
+			"cuttable_wood:spruce/2button",
+			"cuttable_wood:spruce/stripped_wood_from_wood",
+			"cuttable_wood:spruce/log_from_wood",
+			"cuttable_wood:spruce/stairs_from_planks",
+			"cuttable_wood:spruce/slab_from_planks",
+			"cuttable_wood:spruce/trapdoor_from_door",
+			"cuttable_wood:spruce/slab_from_stairs"
+		]
+	}
+}
